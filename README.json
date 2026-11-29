@@ -208,10 +208,10 @@
                 "language": "Python",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-27T15:47:10Z",
-                "open_issues": 3269,
+                "open_issues": 3272,
                 "owner": "python",
                 "repo": "mypy",
-                "stars": 20740,
+                "stars": 20743,
                 "topics": [
                   "linter",
                   "python",
@@ -234,11 +234,11 @@
                 "id": 37489525,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-28T03:02:56Z",
-                "open_issues": 955,
+                "last_commit": "2026-11-29T00:30:22Z",
+                "open_issues": 953,
                 "owner": "pytest-dev",
                 "repo": "pytest",
-                "stars": 14775,
+                "stars": 14791,
                 "topics": [
                   "hacktoberfest",
                   "python",
@@ -286,7 +286,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T04:14:58.374Z",
+    "last_updated": "2026-11-29T03:16:43.996Z",
     "original_repository_info": {
       "archived": false,
       "description": "The purpose of this project is to share knowledge on how awesome Streamlit is and can be",
@@ -298,7 +298,7 @@
       "open_issues": 32,
       "owner": "MarcSkovMadsen",
       "repo": "awesome-streamlit",
-      "stars": 2280,
+      "stars": 2279,
       "topics": [
         "analytics",
         "apps",
